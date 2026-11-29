@@ -4,19 +4,19 @@
   "note": "This manifest describes the current repository files, not the original live export.",
   "files": {
     "index.html": {
-      "remote": "/",
+      "remote": "/index.html",
       "content_type": "text/html; charset=utf-8",
-      "sha256": "5ae8ef180bb6774aa24be3730496573d6ddf50ac2567c3f109401f1e0c599bc4",
-      "bytes": 11203
+      "sha256": "0402391b1fdc11d84c677dcb0334ceb793cc561d0bc9097b9deba9dfc7575dfd",
+      "bytes": 11371
     },
     "styles.css": {
-      "remote": "/styles.css?v=glossary-wrap-1",
+      "remote": "/styles.css?v=creator-credit-1",
       "content_type": "text/css; charset=utf-8",
-      "sha256": "14f9b41b07faa3efde39e701bc97d6602dc9c3a6c2c15cf07086f65827420882",
-      "bytes": 22630
+      "sha256": "8694d774fe91d27a222d66d8a73f4fe8bd1be22a87cf890ca91789b728a457d5",
+      "bytes": 23193
     },
     "script.js": {
-      "remote": "/script.js?v=hero-clean-1",
+      "remote": "/script.js",
       "content_type": "text/javascript; charset=utf-8",
       "sha256": "9cf2b75dbcf713c189b05e5684db97e9f724e402f495ea8ee58f4edce53d9984",
       "bytes": 47559
@@ -58,7 +58,7 @@
       "bytes": 846193
     },
     "images/sex-hormones-infections-header.webp": {
-      "remote": "/images/sex-hormones-infections-header.webp?v=docx-header-1",
+      "remote": "/images/sex-hormones-infections-header.webp",
       "content_type": "image/webp",
       "sha256": "25810f5788d999c22bb7bc97790302e1122026ea24bfea3b9eec9c659e1755ea",
       "bytes": 92784
@@ -74,6 +74,12 @@
       "content_type": "image/png",
       "sha256": "3e9793656f395b37e762d6a627ca691bf36ef2bddc86022c07a471cc2cf87849",
       "bytes": 763193
+    },
+    "images/joyce-giraffe.gif": {
+      "remote": "/images/joyce-giraffe.gif",
+      "content_type": "image/gif",
+      "sha256": "641b471e5cc39ecc200c01c8fe64d6ae08104f74adef2456d9810dfe50bf1236",
+      "bytes": 204718
     }
   }
 }
